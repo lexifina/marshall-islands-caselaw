@@ -108,6 +108,13 @@ Sexual offences and adoption proceedings, matched on the case name, file name an
 - https://rmicourts.org/wp-content/uploads/TRC_CA_00_025_Supp.pdf
 - https://rmicourts.org/wp-content/uploads/TRC_CA_97_124.pdf
 
+## Third pass (2026-11-27)
+
+Script: [`tools/build3c.py`](tools/build3c.py).
+
+- **Law Reports split into decisions.** Each decision reported in the Marshall Islands Law Reports, volumes 1 to 4 (already here as whole volumes under `supreme-court/reports/`), is also its own file, `supreme-court/<year>/milr-<vol>-<date>-<case>.md`, dated by the decision date printed in the report's heading (`Filed ...` where the heading gives both argument and filing dates): 140 decisions. Stipulations of dismissal and decisions without a heading date are not split out; protected matters are excluded; a decision whose date matches one already here is skipped.
+- **Earlier Supreme Court and High Court decisions.** Decisions the Judiciary posted on rmicourts.org between 2017 and 2022 and no longer links: read from rmicourts.org where the file is still served, otherwise from the Internet Archive's capture (`Source-status: secondary copy`), because rmicourts.org answers 404. Dated by the date on the Judiciary's file name, else the date at the end of the decision; 31 added, the rest already reported in MILR, undated (11) or protected. Parties' briefs, records on appeal and notices were not taken.
+- **Correction.** Two High Court decisions had been dated 2026-11-26, the day they were read. A `Kind: correction` commit removes them from `high-court/2026/`, and they are added again under the date each prints (2 August 2011; 25 February 2015).
 ## What AI did and did not do
 
 No model wrote, translated or corrected any decision text, and none runs at build time.
