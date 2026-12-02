@@ -1,7 +1,7 @@
 # TRC_CA_17-149_Lekka-v-Kaiko_supp_eng
 
 - Court: Traditional Rights Court of the Republic of the Marshall Islands
-- Date: 2021-09-07
+- Date: 2021-09-29
 - Language: English
 - Source: https://rmicourts.org/wp-content/uploads/2021/09/TRC_CA_17-149_Lekka-v-Kaiko_supp_eng.pdf
 
