@@ -1,7 +1,7 @@
 # TRC_CA_18-74_eng_majority_makroro-v-lani-et-al
 
 - Court: Traditional Rights Court of the Republic of the Marshall Islands
-- Date: 2021-06-16
+- Date: 2021-06-21
 - Language: English
 - Source: https://rmicourts.org/wp-content/uploads/2021/08/TRC_CA_18-74_eng_majority_makroro-v-lani-et-al.pdf
 

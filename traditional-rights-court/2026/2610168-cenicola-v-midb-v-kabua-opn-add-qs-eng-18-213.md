@@ -1,7 +1,7 @@
 # 2610168-Cenicola-v-MIDB-v-Kabua-Opn-Add-Qs-ENG-18-213
 
 - Court: Traditional Rights Court of the Republic of the Marshall Islands
-- Date: 2026-10-08
+- Date: 2026-10-16
 - Language: English
 - Source: https://rmicourts.org/wp-content/uploads/2610168-Cenicola-v-MIDB-v-Kabua-Opn-Add-Qs-ENG-18-213.pdf
 

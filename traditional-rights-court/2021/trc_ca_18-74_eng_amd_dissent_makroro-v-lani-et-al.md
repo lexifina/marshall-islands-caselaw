@@ -1,7 +1,7 @@
 # TRC_CA_18-74_eng_amd_dissent_makroro-v-lani-et-al
 
 - Court: Traditional Rights Court of the Republic of the Marshall Islands
-- Date: 2021-06-17
+- Date: 2021-06-22
 - Language: English
 - Source: https://rmicourts.org/wp-content/uploads/2021/08/TRC_CA_18-74_eng_amd_dissent_makroro-v-lani-et-al.pdf
 

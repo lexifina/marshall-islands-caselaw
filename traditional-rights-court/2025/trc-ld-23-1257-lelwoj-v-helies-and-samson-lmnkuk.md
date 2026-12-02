@@ -1,7 +1,7 @@
 # TRC-LD-23-1257-lelwoj-v-helies-and-samson-LmnkUk
 
 - Court: Traditional Rights Court of the Republic of the Marshall Islands
-- Date: 2025-03-04
+- Date: 2025-03-17
 - Language: Marshallese
 - Source: https://rmicourts.org/wp-content/uploads/TRC-LD-23-1257-lelwoj-v-helies-and-samson-LmnkUk.pdf
 

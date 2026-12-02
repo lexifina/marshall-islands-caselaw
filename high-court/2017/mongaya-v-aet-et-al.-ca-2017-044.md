@@ -1,7 +1,7 @@
 # Mongaya-v-AET-et-al.-CA-2017-044
 
 - Court: High Court of the Republic of the Marshall Islands
-- Date: 2017-08-10
+- Date: 2017-10-25
 - Language: English
 - Source: https://rmicourts.org/wp-content/uploads/2017/10/Mongaya-v-AET-et-al.-CA-2017-044.pdf
 
