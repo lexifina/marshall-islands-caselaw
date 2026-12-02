@@ -1,6 +1,6 @@
 # Marshall Islands: court decisions in git
 
-Decisions of the courts of the Republic of the Marshall Islands as a git history: one file per decision, one commit per decision on the day it was given, with the court as the commit's author. Private for now.
+Decisions of the courts of the Republic of the Marshall Islands as a git history: one file per decision, one commit per decision on the day it was given, with the court as the commit's author.
 
 **What is in it now:** the decisions the Judiciary publishes at [rmicourts.org](https://rmicourts.org/): the Supreme Court's decisions since 2017 and the Marshall Islands Law Reports (volumes 1 to 4 and the digest, with each reported decision since 1982 also as its own file), the High Court's selected decisions, and the Traditional Rights Court's decisions, many in both English and Marshallese. Counts and held items are in [REPRODUCE.md](REPRODUCE.md).
 
